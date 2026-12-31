@@ -1,0 +1,24 @@
+# SculptWerks — werks-render manifest
+# Version 0.0.35 — Monday 30 November 2026
+
+[package]
+name = "werks-render"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+werks-geom.workspace = true
+werks-mesh.workspace = true
+
+wgpu.workspace = true
+bytemuck.workspace = true
+png.workspace = true
+jpeg-encoder.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,117 @@
+# SculptWerks — workspace manifest
+# Version 1.0.0 — Wednesday 23 December 2026
+#
+# Dependencies run one way only: werks-geom → werks-mesh; werks-render,
+# werks-io and werks-surface build on both; werks-input stands alone;
+# werks-volume and werks-boolean build on werks-geom and werks-mesh;
+# werks-modifier builds on werks-geom, werks-mesh and werks-surface;
+# werks-brush builds on
+# werks-surface, werks-volume and werks-input; the sculptwerks
+# binary ties them together. Further
+# crates join at their milestones (production notes §8). Third-party crates
+# are added when first needed, at exact versions locked in Cargo.lock.
+
+[workspace]
+resolver = "3"
+members = [
+    "crates/werks-geom",
+    "crates/werks-mesh",
+    "crates/werks-render",
+    "crates/werks-io",
+    "crates/werks-input",
+    "crates/werks-surface",
+    "crates/werks-detail",
+    "crates/werks-brush",
+    "crates/werks-volume",
+    "crates/werks-boolean",
+    "crates/werks-modifier",
+    "crates/sculptwerks",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+# egui 0.36 / egui-wgpu 0.36 require Rust 1.95.
+rust-version = "1.95"
+license = "GPL-3.0-or-later"
+authors = ["archerprojects"]
+repository = "https://github.com/archerprojects/sculptwerks"
+homepage = "https://github.com/archerprojects/sculptwerks"
+
+[workspace.dependencies]
+# Internal crates.
+werks-geom = { path = "crates/werks-geom" }
+werks-mesh = { path = "crates/werks-mesh" }
+werks-render = { path = "crates/werks-render" }
+werks-io = { path = "crates/werks-io" }
+werks-input = { path = "crates/werks-input" }
+werks-surface = { path = "crates/werks-surface" }
+werks-detail = { path = "crates/werks-detail" }
+werks-brush = { path = "crates/werks-brush" }
+werks-volume = { path = "crates/werks-volume" }
+werks-boolean = { path = "crates/werks-boolean" }
+werks-modifier = { path = "crates/werks-modifier" }
+
+# Windowing, GPU and UI.
+winit = "0.30.13"
+wgpu = "30.0.1"
+egui = "0.36.2"
+egui-winit = "0.36.2"
+egui-wgpu = { version = "0.36.2", features = ["winit", "wayland", "x11"] }
+pollster = "1.0.1"
+bytemuck = { version = "1.25.2", features = ["derive"] }
+
+# Geometry.
+glam = "0.34.1"
+robust = "1.2.0"
+
+# Work on every core (production notes §4.10).
+rayon = "1.12.0"
+
+# Support.
+directories = "6.0.0"
+log = "0.4.34"
+env_logger = "0.11.11"
+anyhow = "1.0.104"
+serde = { version = "1.0.229", features = ["derive"] }
+toml = "1.1.8"
+# The pen on X11: XInput2, pure Rust (production notes §4.3); the version
+# winit already brings in.
+x11rb = { version = "0.13.2", features = ["xinput"] }
+# The desktop portal (file dialogs, Open With), called over D-Bus.
+zbus = "5.19.0"
+
+# Files. serde_json is held at 1.0.151; float_roundtrip reads f64 values
+# back bit-identical.
+serde_json = { version = "=1.0.151", features = ["float_roundtrip"] }
+# Brush tips: height-map alphas from PNG, vector displacement maps from
+# OpenEXR (production notes §4.2), both pure Rust. png is the version egui
+# already brings in.
+png = "0.18.1"
+exr = "1.74.3"
+# Export Canvas Image's JPG (SD-SW-008), pure Rust.
+# Licence (MIT OR Apache-2.0) AND IJG, for THIRD_PARTY_NOTICES.md.
+jpeg-encoder = "=0.7.1"
+# The exact Boolean's crossing points in exact fractions (production notes
+# §4.5, M09), all MIT OR Apache-2.0; num-rational 0.4 takes num-bigint 0.4.
+num-rational = "=0.4.2"
+num-bigint = "=0.4.8"
+num-traits = "=0.2.19"
+# 3MF packages (zip): deflate and its checksum.
+flate2 = "1.1.10"
+crc32fast = "1.5.2"
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+lto = "thin"
+
+# Optimise dependencies (wgpu, naga, egui) even in debug builds so the canvas
+# stays responsive while the workspace's own crates keep fast incremental compiles.
+[profile.dev.package."*"]
+opt-level = 2

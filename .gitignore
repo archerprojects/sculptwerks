@@ -1,0 +1,13 @@
+# SculptWerks — git ignore rules
+# Version 0.0.1 — Friday 13 November 2026
+
+# Cargo build output
+/target/
+/dist/
+/node_modules/
+
+# flatpak-builder output and caches
+/build-dir/
+/.flatpak-builder/
+/repo/
+*.flatpak

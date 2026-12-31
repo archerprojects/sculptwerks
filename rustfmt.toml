@@ -1,0 +1,4 @@
+# SculptWerks — rustfmt configuration
+# Version 0.0.1 — Friday 13 November 2026
+edition = "2024"
+max_width = 100

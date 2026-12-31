@@ -1,0 +1,32 @@
+# SculptWerks — ZBrush keymap preset | v1.0.0 | Wednesday 23 December 2026
+#
+# ZBrush-style keys, from Maxon's defaults: S sets the brush's radius (Draw
+# Size) and U its strength (Z Intensity); Ctrl+Z and Ctrl+Shift+Z undo and
+# redo. Space opens the view pie (ZBrush's Space quick menu) and Tab the panel
+# (ZBrush hides and shows its trays with Tab). ZBrush has no pivot-point model
+# or 3D cursor, so the Pivot Point pie and the snap pie keep SculptWerks'
+# defaults (. and Shift+S). ZBrush has no right-hand taps, so this preset binds
+# none. The pen's two barrel buttons open the view pie and the panel.
+#
+# Built in and never changed: changing a key in Preferences → Keys copies this
+# table into Custom (`keymap-custom.toml` in the config folder).
+
+name = "ZBrush"
+
+[keys]
+undo = "Ctrl+Z"
+redo = "Ctrl+Shift+Z"
+brush_radius = "S"
+brush_strength = "U"
+pivot_pie = "."
+snap_pie = "Shift+S"
+view_pie = "Space"
+panel = "Tab"
+
+[taps]
+
+# The pen's two barrel buttons (the tip is the brush stroke; the eraser end
+# erases). Both rebindable in Preferences → Keys.
+[pens]
+view_pie = "Lower"
+panel = "Upper"

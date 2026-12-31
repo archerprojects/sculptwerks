@@ -1,0 +1,23 @@
+# SculptWerks — werks-modifier manifest
+# Version 0.0.40 — Wednesday 2 December 2026
+
+[package]
+name = "werks-modifier"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+werks-geom.workspace = true
+werks-mesh.workspace = true
+werks-surface.workspace = true
+werks-boolean.workspace = true
+rayon.workspace = true
+png.workspace = true
+
+[lints]
+workspace = true

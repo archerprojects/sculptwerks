@@ -1,0 +1,30 @@
+# SculptWerks — Blender keymap preset | v0.0.69 | Wednesday 23 December 2026
+#
+# Blender-style keys. The sculpting keys match SculptWerks' own (they are
+# Blender's already): Ctrl+Z / Ctrl+Shift+Z undo and redo, F and Shift+F the
+# brush radius and strength, `.` the Pivot Point pie, Shift+S the snap pie.
+# The view pie is `` ` `` (Blender's `~` pie) and the panel is N (Blender's
+# sidebar). Blender has no right-hand taps, so this preset binds none.
+#
+# Built in and never changed: changing a key in Preferences → Keys copies this
+# table into Custom (`keymap-custom.toml` in the config folder).
+
+name = "Blender"
+
+[keys]
+undo = "Ctrl+Z"
+redo = "Ctrl+Shift+Z"
+brush_radius = "F"
+brush_strength = "Shift+F"
+pivot_pie = "."
+snap_pie = "Shift+S"
+view_pie = "`"
+panel = "N"
+
+[taps]
+
+# The pen's two barrel buttons (the tip is the brush stroke; the eraser end
+# erases). Both rebindable in Preferences → Keys.
+[pens]
+view_pie = "Lower"
+panel = "Upper"

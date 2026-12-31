@@ -1,0 +1,22 @@
+# SculptWerks — werks-input manifest
+# Version 0.0.6 — Friday 13 November 2026
+
+[package]
+name = "werks-input"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+serde.workspace = true
+log.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+x11rb.workspace = true
+
+[lints]
+workspace = true

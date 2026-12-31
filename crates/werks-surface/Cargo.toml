@@ -1,0 +1,20 @@
+# SculptWerks — werks-surface manifest
+# Version 0.0.7 — Friday 13 November 2026
+
+[package]
+name = "werks-surface"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+werks-geom.workspace = true
+werks-mesh.workspace = true
+rayon.workspace = true
+
+[lints]
+workspace = true

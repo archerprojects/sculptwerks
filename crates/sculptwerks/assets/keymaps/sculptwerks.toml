@@ -1,0 +1,35 @@
+# SculptWerks — SculptWerks keymap preset | v0.0.69 | Wednesday 23 December 2026
+#
+# The default. The sculpting keys are Blender's: Ctrl+Z and Ctrl+Shift+Z undo
+# and redo, F and Shift+F set the brush's radius and strength, `.` opens the
+# Pivot Point pie and Shift+S the 3D cursor's snap pie. SculptWerks adds two
+# right-hand taps: Right Alt opens the view pie at the cursor, Right Ctrl
+# opens the last panel or hides the open one. `` ` `` also opens the view pie.
+#
+# A tap is a right-hand modifier pressed and released alone (the toolkit does
+# not tell left from right modifiers, so taps are read from the window's own
+# key events). Built in and never changed: changing a key in Preferences →
+# Keys copies this table into Custom (`keymap-custom.toml` in the config
+# folder). Hold Ctrl inverts the brush and Hold Shift smooths; Shift +
+# right-click places the 3D cursor — those are pointer modifiers, fixed.
+
+name = "SculptWerks"
+
+[keys]
+undo = "Ctrl+Z"
+redo = "Ctrl+Shift+Z"
+brush_radius = "F"
+brush_strength = "Shift+F"
+pivot_pie = "."
+snap_pie = "Shift+S"
+view_pie = "`"
+
+[taps]
+view_pie = "RightAlt"
+panel = "RightCtrl"
+
+# The pen's two barrel buttons (the tip is the brush stroke; the eraser end
+# erases). Both rebindable in Preferences → Keys.
+[pens]
+view_pie = "Lower"
+panel = "Upper"

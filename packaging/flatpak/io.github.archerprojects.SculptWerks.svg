@@ -1,0 +1,30 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8965B"/>
+      <stop offset="1" stop-color="#BE5A30"/>
+    </linearGradient>
+    <linearGradient id="slab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3C3845"/>
+      <stop offset="1" stop-color="#2B2832"/>
+    </linearGradient>
+  </defs>
+
+  <!-- tile -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#tile)"/>
+
+  <!-- graphics tablet -->
+  <rect x="24" y="42" width="80" height="58" rx="12" fill="url(#slab)"/>
+  <rect x="31" y="49" width="66" height="44" rx="8" fill="#48434F"/>
+  <circle cx="35" cy="46.5" r="1.8" fill="#E8965B"/>
+  <rect x="44" y="45" width="26" height="3" rx="1.5" fill="#2B2832" opacity="0.6"/>
+
+  <!-- stylus, lying across the tablet -->
+  <g transform="translate(64 71) rotate(-35)">
+    <rect x="-6" y="-36" width="12" height="50" rx="6" fill="#ECE0CF"/>
+    <rect x="-6" y="-36" width="12" height="14" rx="6" fill="#D9B38C"/>
+    <rect x="-6" y="1" width="12" height="6" fill="#C9A982"/>
+    <polygon points="-6,14 6,14 0,28" fill="#F2E7DA"/>
+    <polygon points="-3,23 3,23 0,28" fill="#241812"/>
+  </g>
+</svg>

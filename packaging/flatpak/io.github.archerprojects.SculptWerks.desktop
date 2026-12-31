@@ -1,0 +1,14 @@
+# SculptWerks — desktop entry
+# Version 1.0.0 — Wednesday 23 December 2026
+[Desktop Entry]
+Type=Application
+Name=SculptWerks
+GenericName=3D Sculpting
+Comment=Sculpt 3D forms and hand them off
+Exec=sculptwerks %f
+Icon=io.github.archerprojects.SculptWerks
+Terminal=false
+Categories=Graphics;3DGraphics;
+Keywords=3D;sculpt;model;clay;brush;
+MimeType=model/gltf-binary;model/obj;model/stl;model/3mf;model/gltf+json;
+StartupWMClass=io.github.archerprojects.SculptWerks

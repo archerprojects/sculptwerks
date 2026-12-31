@@ -1,0 +1,23 @@
+# SculptWerks — werks-mesh manifest
+# Version 0.0.39 — Tuesday 1 December 2026
+
+[package]
+name = "werks-mesh"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+werks-geom.workspace = true
+# The modifier stack's values, saved in the native file and the settings.
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

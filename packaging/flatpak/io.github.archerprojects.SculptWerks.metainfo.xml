@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SculptWerks — AppStream metainfo
+  Version 1.0.0 — Wednesday 23 December 2026
+  Screenshots are in the repository's screenshots/ folder.
+-->
+<component type="desktop-application">
+  <id>io.github.archerprojects.SculptWerks</id>
+  <name>SculptWerks</name>
+  <summary>Sculpt 3D forms and hand them off</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="io.github.archerprojects">
+    <name>archerprojects</name>
+  </developer>
+  <description>
+    <p>
+      SculptWerks is a digital sculpting application for Linux. Rough a form out
+      with clay and build brushes under pen pressure and tilt, add fine detail on
+      a multiresolution stack, turn it into a printable solid, then hand it off to
+      Blender, a slicer or the rest of the suite.
+    </p>
+    <ul>
+      <li>Sculpt with clay, draw, crease, pinch, inflate, flatten, grab and smooth, under pen pressure and tilt</li>
+      <li>Multiresolution detail: subdivide a coarse form and add fine detail on top of it</li>
+      <li>Build solids from primitives, booleans, hollowing and lattice infill for printing</li>
+      <li>Modifiers, masking and vertex groups, shared with the suite</li>
+      <li>Export to OBJ, STL, glTF and 3MF; sculpt layers hand off to Blender as shape keys</li>
+      <li>Open the native glTF; import OBJ, STL, glTF and 3MF</li>
+      <li>Keymaps: SculptWerks, Blender, ZBrush or your own, with the pen's barrel buttons remappable</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.archerprojects.SculptWerks.desktop</launchable>
+  <url type="homepage">https://github.com/archerprojects/sculptwerks</url>
+  <url type="bugtracker">https://github.com/archerprojects/sculptwerks/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/archerprojects/sculptwerks/main/screenshots/sculptwerks1.png</image>
+      <caption>The Modifiers tab, over a sculpted form</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/archerprojects/sculptwerks/main/screenshots/sculptwerks2.png</image>
+      <caption>The Sculpt tab, with the Clay brush chosen</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/archerprojects/sculptwerks/main/screenshots/sculptwerks3.png</image>
+      <caption>The Volume tab, with Primitives chosen</caption>
+    </screenshot>
+  </screenshots>
+  <provides>
+    <binary>sculptwerks</binary>
+    <mediatype>model/gltf-binary</mediatype>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <categories>
+    <category>Graphics</category>
+    <category>3DGraphics</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-23" type="stable">
+      <url type="details">https://github.com/archerprojects/sculptwerks/releases/tag/v1.0.0</url>
+      <description>
+        <p>Initial release.</p>
+        <ul>
+          <li>Clay, draw, crease, pinch, inflate, flatten, grab and smooth brushes, under pen pressure and tilt</li>
+          <li>Multiresolution detail, with sculpt layers</li>
+          <li>Volume tier: primitives, booleans, hollowing and lattice infill for printing</li>
+          <li>Modifiers, masking and vertex groups shared with the suite</li>
+          <li>Export to OBJ, STL, glTF and 3MF; sculpt layers hand off to Blender as shape keys</li>
+          <li>Keymaps: SculptWerks, Blender, ZBrush or your own, with the pen's barrel buttons remappable</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>
